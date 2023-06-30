@@ -1,0 +1,1 @@
+Welcome to the ghostlulzvulntakeover.github.io wiki
